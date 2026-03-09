@@ -26,7 +26,7 @@ def test_build_signal_snapshots(monkeypatch):
     def fake_prepare(symbol, builder, config, start, end):
         if symbol == "SPY":
             return spy
-        if symbol == "^VIX":
+        if symbol == "VIX3M":
             return vix
         raise AssertionError("unexpected symbol")
 
