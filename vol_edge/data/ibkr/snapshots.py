@@ -71,7 +71,7 @@ def build_signal_snapshots(
     end_dt = datetime.combine(end + timedelta(days=1), time(0), tzinfo=NY_TZ).astimezone(timezone.utc)
 
     spy_minutes = _prepare_minutes("SPY", _contract, config, start_dt, end_dt)
-    vix_minutes = _prepare_minutes("^VIX", _vix_contract, config, start_dt, end_dt)
+    vix_minutes = _prepare_minutes(config.data.ibkr.vix_symbol, _vix_contract, config, start_dt, end_dt)
     vix3m_df = load_vix3m_with_fallback(config, start_dt, end_dt)
     if not vix3m_df.index.tz:
         vix3m_df.index = pd.to_datetime(vix3m_df.index).tz_localize(NY_TZ)

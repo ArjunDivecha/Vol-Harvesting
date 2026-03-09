@@ -55,7 +55,7 @@ class IBKRConnectionConfig(BaseModel):
     port: int = 7496
     client_id: int = 7
     connect_timeout: float = 10.0
-    vix_symbol: str = "VIX"
+    vix_symbol: str = "VIX3M"
     vix3m_symbol: str = "VIX3M"
 
 
