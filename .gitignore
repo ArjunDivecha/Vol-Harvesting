@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.vite/
+.env
+*.log
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.pytest_cache/
+.coverage
+
+# Run artifacts
+.vol_edge_runs/

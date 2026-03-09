@@ -1,0 +1,29 @@
+{
+  "name": "via-website",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"vite\" \"node server.js\"",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@prisma/client": "^6",
+    "axios": "^1.13.6",
+    "bootstrap": "^5",
+    "cors": "^2.8.6",
+    "express": "^5",
+    "react": "^19",
+    "react-bootstrap": "^2",
+    "react-dom": "^19",
+    "react-router-dom": "^7",
+    "recharts": "^3.8.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4",
+    "concurrently": "^9",
+    "prisma": "^6",
+    "vite": "^6"
+  }
+}
